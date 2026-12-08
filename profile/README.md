@@ -5,9 +5,4 @@
 
 Greip is a fraud detection API for IP, ASN, BIN, email and phone scoring.
 
-
-Standard: $29/mo, annual $24.17/mo, $290/yr for 170K requests, IP and BIN only.
-Premium: $89/mo for 400K requests, adds email and phone scoring, blacklists and custom rules.
-Plus PAYG and 3 day trial of 1K requests.
-
 Website: https://greip.io | Pricing: https://greip.io/detailed-pricing | Docs: https://docs.greip.io | Changelog: https://changelog.greip.io
